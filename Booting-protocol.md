@@ -1,4 +1,4 @@
-# Boot image structure
+### Boot image structure
 --------------------
   Loader
 --------------------
@@ -9,14 +9,14 @@
   Core image
 --------------------
 
-# Core image structure
+### Core image structure
 
-# Loader functionality
+### Loader functionality
 * Load HAL 
 * Set up initial C run-time environment for HAL
 * Jump to HAL
 
-# HAL functionality
+### HAL functionality
 * Load kernel and set up 1-to-1 mapping for kernel
 * Interrupt handling
 * Context switch
