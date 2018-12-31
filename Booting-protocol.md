@@ -1,4 +1,5 @@
 ### Boot image structure
+```text
 --------------------
   Loader
 --------------------
@@ -8,6 +9,7 @@
 --------------------
   Core image
 --------------------
+```
 
 ### Core image structure
 
